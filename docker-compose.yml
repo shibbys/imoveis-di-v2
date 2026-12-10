@@ -2,7 +2,7 @@ services:
   imoveis-di:
     build: .
     ports:
-      - "8001:8000"
+      - "127.0.0.1:8001:8000"
     volumes:
       - ./data:/data   # DB e workspaces persistidos fora do container
     env_file: .env
